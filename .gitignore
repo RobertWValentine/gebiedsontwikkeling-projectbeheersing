@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+~$*
+.gstack/
+.venv/
+venv/
+tests/weigerlijst.local.txt
+.env
+.env.local
+.last-test-run
